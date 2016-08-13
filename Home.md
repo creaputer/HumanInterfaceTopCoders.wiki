@@ -1,3 +1,6 @@
 Welcome to the HumanInterfaceTopCoders wiki!
 
-이제 wiki 써 지나?
+# 소스받기
+`mkdir hi_source`
+`cd hi_source`
+`git clone https://github.com/creaputer/HumanInterfaceTopCoders.git`
