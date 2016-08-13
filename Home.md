@@ -6,3 +6,10 @@ mkdir hi_source
 cd hi_source
 git clone https://github.com/creaputer/HumanInterfaceTopCoders.git
 ```
+
+## 소스 올리기
+```
+git add .
+git commit
+git push
+```
